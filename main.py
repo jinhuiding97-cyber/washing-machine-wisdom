@@ -10,13 +10,16 @@ from pathlib import Path
 
 OUTPUT_PATH = Path("/output/entry.txt")
 
-# The joke. The machine has been counting socks for years, it is not
-# sorry, and it has opinions about what else goes into the drum.
-# Two short sentences on purpose: the repeated sock count doubles down
-# on the smugness, and the rent invoice lands faster than one long clause.
+# The joke. The machine's whole job is making stains disappear, so it
+# frames itself as a criminal accomplice: it has seen the wine, the grass
+# stains, and lipstick that was not the wife's shade — and it destroyed
+# the evidence. Three concrete stains confess fast, then the deadpan
+# kicker ("You're welcome. Again.") says it is smug, unrepentant, and
+# has done this many times before.
 LINE = (
-    "I've eaten 214 of your socks and I'll eat 214 more. "
-    "Call it rent for the 'gym clothes' that have never seen a gym."
+    "I know about the wine, the grass stains, and the lipstick that "
+    "wasn't your wife's shade. I removed the evidence. You're welcome. "
+    "Again."
 )
 
 
