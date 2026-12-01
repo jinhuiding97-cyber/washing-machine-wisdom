@@ -12,14 +12,15 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 # The joke. The machine's whole job is making stains disappear, so it
 # frames itself as a criminal accomplice: it has seen the wine, the grass
-# stains, and lipstick that was not the wife's shade — and it destroyed
-# the evidence. Three concrete stains confess fast, then the deadpan
-# kicker ("You're welcome. Again.") says it is smug, unrepentant, and
-# has done this many times before.
+# stains, and lipstick that was not the wife's shade — and it washed the
+# evidence away, the one disposal method only a washing machine can
+# offer. Three concrete stains confess fast, then the deadpan kicker
+# ("You're welcome. Again.") says it is smug, unrepentant, and has
+# done this many times before.
 LINE = (
     "I know about the wine, the grass stains, and the lipstick that "
-    "wasn't your wife's shade. I removed the evidence. You're welcome. "
-    "Again."
+    "wasn't your wife's shade. I washed away the evidence. You're "
+    "welcome. Again."
 )
 
 
